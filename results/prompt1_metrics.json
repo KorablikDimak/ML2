@@ -1,0 +1,74 @@
+{
+    "total_videos": 178,
+    "evaluated_videos": 178,
+    "accuracy": 0.46629213483146065,
+    "macro_precision": 0.6326462765957447,
+    "macro_recall": 0.3488361787994141,
+    "macro_f1": 0.36461186242009275,
+    "per_class": {
+        "Birds": {
+            "true_count": 28,
+            "predicted_count": 14,
+            "precision": 0.5714285714285714,
+            "recall": 0.2857142857142857,
+            "f1": 0.38095238095238093
+        },
+        "Bugs": {
+            "true_count": 13,
+            "predicted_count": 40,
+            "precision": 0.125,
+            "recall": 0.38461538461538464,
+            "f1": 0.18867924528301888
+        },
+        "Cats": {
+            "true_count": 22,
+            "predicted_count": 2,
+            "precision": 1.0,
+            "recall": 0.09090909090909091,
+            "f1": 0.16666666666666669
+        },
+        "Dogs": {
+            "true_count": 51,
+            "predicted_count": 94,
+            "precision": 0.43617021276595747,
+            "recall": 0.803921568627451,
+            "f1": 0.5655172413793104
+        },
+        "Fish": {
+            "true_count": 21,
+            "predicted_count": 14,
+            "precision": 0.9285714285714286,
+            "recall": 0.6190476190476191,
+            "f1": 0.742857142857143
+        },
+        "Horses": {
+            "true_count": 27,
+            "predicted_count": 13,
+            "precision": 1.0,
+            "recall": 0.48148148148148145,
+            "f1": 0.65
+        },
+        "Rabbits": {
+            "true_count": 8,
+            "predicted_count": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+        },
+        "Reptiles": {
+            "true_count": 8,
+            "predicted_count": 1,
+            "precision": 1.0,
+            "recall": 0.125,
+            "f1": 0.2222222222222222
+        }
+    },
+    "top_1_accuracy": 0.46629213483146065,
+    "top_2_accuracy": 0.6460674157303371,
+    "top_3_accuracy": 0.7640449438202247,
+    "top_4_accuracy": 0.8820224719101124,
+    "top_5_accuracy": 0.898876404494382,
+    "top_6_accuracy": 0.9438202247191011,
+    "top_7_accuracy": 0.9719101123595506,
+    "top_8_accuracy": 1.0
+}

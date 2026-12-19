@@ -1,0 +1,3 @@
+What pet is shown in this frame?
+Answer with exactly one word from this list:
+Birds, Bugs, Cats, Dogs, Fish, Horses, Rabbits, Reptiles.
